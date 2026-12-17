@@ -1,0 +1,88 @@
+name: Sync module versions and publish website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.html"
+      - "**/*.css"
+      - "**/*.js"
+      - "**/*.mjs"
+      - "data/**"
+      - "assets/**"
+      - "macros/**"
+      - ".nojekyll"
+      - ".github/workflows/sync-modules.yml"
+  schedule:
+    # 08:17 Asia/Taipei; GitHub schedules may run later during service load.
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - name: Check version-selection safeguards
+        run: node --test tests/version-sync.test.mjs
+      - name: Sync published module metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-modules.mjs
+      - name: Summarize module releases
+        run: |
+          node --input-type=module - <<'NODE'
+          import { appendFile, readFile } from "node:fs/promises";
+          import { formatStepSummary } from "./scripts/sync-modules.mjs";
+          const snapshot = JSON.parse(await readFile("data/modules.json", "utf8"));
+          await appendFile(process.env.GITHUB_STEP_SUMMARY, formatStepSummary(snapshot));
+          NODE
+      - name: Prepare public files
+        run: |
+          node --input-type=module - <<'NODE'
+          import { cp, mkdir, readdir } from "node:fs/promises";
+          await mkdir("_site", { recursive: true });
+          const publicDirectories = new Set(["assets", "data", "macros", "styles"]);
+          const publicFiles = /(?:\.(?:html|css|js|svg|ico|png|webp)$|^\.nojekyll$|^robots\.txt$|^sitemap\.xml$)/;
+          for (const entry of await readdir(".", { withFileTypes: true })) {
+            if ((entry.isDirectory() && publicDirectories.has(entry.name))
+              || (entry.isFile() && publicFiles.test(entry.name))) {
+              await cp(entry.name, "_site/" + entry.name, { recursive: true });
+            }
+          }
+          NODE
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

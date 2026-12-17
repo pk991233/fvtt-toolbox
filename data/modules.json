@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T22:17:32.000Z",
+  "modules": {
+    "optional-damage": {
+      "id": "optional-damage",
+      "repository": "pk991233/optional-damage",
+      "version": "1.0.0",
+      "manifestUrl": "https://raw.githubusercontent.com/pk991233/optional-damage/main/module.json",
+      "downloadUrl": "https://raw.githubusercontent.com/pk991233/optional-damage/main/downloads/optional-damage-v1.0.0.zip",
+      "releaseUrl": "https://github.com/pk991233/optional-damage/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-07T12:51:53.000Z",
+      "source": "release",
+      "sourceRef": "v1.0.0",
+      "sourceManifestUrl": "https://github.com/pk991233/optional-damage/blob/v1.0.0/module.json",
+      "compatibility": {
+        "foundry": {
+          "minimum": "13",
+          "verified": "13.351",
+          "maximum": "13"
+        },
+        "systems": [
+          {
+            "id": "dnd5e",
+            "minimum": "5.0.0",
+            "verified": "5.3.3",
+            "maximum": "5.3.3"
+          }
+        ]
+      },
+      "checkedAt": "2026-12-17T22:17:32.000Z",
+      "attemptedAt": "2026-12-17T22:17:32.000Z",
+      "syncStatus": "ok",
+      "syncWarnings": [],
+      "validation": {
+        "method": "github-metadata",
+        "checkedAt": "2026-12-17T22:17:32.000Z",
+        "manifestSource": "release-tag",
+        "tagManifestBlobSha": "a44bbe5533faf9c00f13630d967930306243c964",
+        "releaseAssetMetadataChecked": true,
+        "releaseManifestHttpChecked": false,
+        "packageHttpChecked": false,
+        "releaseManifestAssetUrl": "https://github.com/pk991233/optional-damage/releases/download/v1.0.0/module.json",
+        "releaseAssets": [
+          {
+            "name": "module.json",
+            "state": "uploaded",
+            "size": 1158,
+            "url": "https://github.com/pk991233/optional-damage/releases/download/v1.0.0/module.json",
+            "digest": "sha256:47510abfa30b1dbeda9e39f13d710c0fc137d10a7829388618bffda96c657239"
+          },
+          {
+            "name": "optional-damage.zip",
+            "state": "uploaded",
+            "size": 75401,
+            "url": "https://github.com/pk991233/optional-damage/releases/download/v1.0.0/optional-damage.zip",
+            "digest": "sha256:ee2c45726a6a475412dafcbcf7c9e8bce040a1821903c5483939537baec72c70"
+          }
+        ],
+        "canonicalManifestMetadataChecked": true,
+        "canonicalManifestBlobSha": "a44bbe5533faf9c00f13630d967930306243c964"
+      }
+    },
+    "reusable-spell-zones": {
+      "id": "reusable-spell-zones",
+      "repository": "pk991233/reusable-spell-zones",
+      "version": "0.9.7",
+      "manifestUrl": "https://github.com/pk991233/reusable-spell-zones/releases/latest/download/module.json",
+      "downloadUrl": "https://github.com/pk991233/reusable-spell-zones/releases/download/v0.9.7/reusable-spell-zones.zip",
+      "releaseUrl": "https://github.com/pk991233/reusable-spell-zones/releases/tag/v0.9.7",
+      "publishedAt": "2026-12-16T20:17:11.000Z",
+      "source": "release",
+      "sourceRef": "v0.9.7",
+      "sourceManifestUrl": "https://github.com/pk991233/reusable-spell-zones/blob/v0.9.7/module.json",
+      "compatibility": {
+        "foundry": {
+          "minimum": "13.347",
+          "verified": "13.351",
+          "maximum": "13"
+        },
+        "systems": [
+          {
+            "id": "dnd5e",
+            "minimum": "5.0.0",
+            "verified": "5.3.3",
+            "maximum": "5.99.99"
+          }
+        ]
+      },
+      "checkedAt": "2026-12-17T22:17:32.000Z",
+      "attemptedAt": "2026-12-17T22:17:32.000Z",
+      "syncStatus": "ok",
+      "syncWarnings": [],
+      "validation": {
+        "method": "github-metadata",
+        "checkedAt": "2026-12-17T22:17:32.000Z",
+        "manifestSource": "release-tag",
+        "tagManifestBlobSha": "6c5c95b0b262b4b7dec2399c8ba09315e61375f2",
+        "releaseAssetMetadataChecked": true,
+        "releaseManifestHttpChecked": false,
+        "packageHttpChecked": false,
+        "releaseManifestAssetUrl": "https://github.com/pk991233/reusable-spell-zones/releases/download/v0.9.7/module.json",
+        "releaseAssets": [
+          {
+            "name": "module.json",
+            "state": "uploaded",
+            "size": 1256,
+            "url": "https://github.com/pk991233/reusable-spell-zones/releases/download/v0.9.7/module.json",
+            "digest": "sha256:1aaf274f29841e8d8461136e1b9f62c54330650550c715fab708a2bba8253bd9"
+          },
+          {
+            "name": "reusable-spell-zones.zip",
+            "state": "uploaded",
+            "size": 68541,
+            "url": "https://github.com/pk991233/reusable-spell-zones/releases/download/v0.9.7/reusable-spell-zones.zip",
+            "digest": "sha256:f8e27992dc8171371666c79e3167215244f86d536ba74a3fc93d4da32dd98c9e"
+          }
+        ]
+      }
+    },
+    "dnd5e-rules-qol": {
+      "id": "dnd5e-rules-qol",
+      "repository": "pk991233/dnd5e-rules-qol",
+      "version": "0.4.0",
+      "manifestUrl": "https://github.com/pk991233/dnd5e-rules-qol/releases/latest/download/module.json",
+      "downloadUrl": "https://github.com/pk991233/dnd5e-rules-qol/releases/download/v0.4.0/dnd5e-rules-qol.zip",
+      "releaseUrl": "https://github.com/pk991233/dnd5e-rules-qol/releases/tag/v0.4.0",
+      "publishedAt": "2026-12-17T18:46:30.000Z",
+      "source": "release",
+      "sourceRef": "v0.4.0",
+      "sourceManifestUrl": "https://github.com/pk991233/dnd5e-rules-qol/blob/v0.4.0/module.json",
+      "compatibility": {
+        "foundry": {
+          "minimum": "13.339",
+          "verified": "13.351",
+          "maximum": "13"
+        },
+        "systems": [
+          {
+            "id": "dnd5e",
+            "minimum": "5.0.0",
+            "verified": "5.3.3",
+            "maximum": "5.99.99"
+          }
+        ]
+      },
+      "checkedAt": "2026-12-17T22:17:32.000Z",
+      "attemptedAt": "2026-12-17T22:17:32.000Z",
+      "syncStatus": "ok",
+      "syncWarnings": [],
+      "validation": {
+        "method": "github-metadata",
+        "checkedAt": "2026-12-17T22:17:32.000Z",
+        "manifestSource": "release-tag",
+        "tagManifestBlobSha": "1f495fffb8762d855b635db422684a5f57a18220",
+        "releaseAssetMetadataChecked": true,
+        "releaseManifestHttpChecked": false,
+        "packageHttpChecked": false,
+        "releaseManifestAssetUrl": "https://github.com/pk991233/dnd5e-rules-qol/releases/download/v0.4.0/module.json",
+        "releaseAssets": [
+          {
+            "name": "dnd5e-rules-qol.zip",
+            "state": "uploaded",
+            "size": 35687,
+            "url": "https://github.com/pk991233/dnd5e-rules-qol/releases/download/v0.4.0/dnd5e-rules-qol.zip",
+            "digest": "sha256:b6d84148da10466432a6750dfbc082a4001812608f44d9c38ce428d0131a55d1"
+          },
+          {
+            "name": "module.json",
+            "state": "uploaded",
+            "size": 1289,
+            "url": "https://github.com/pk991233/dnd5e-rules-qol/releases/download/v0.4.0/module.json",
+            "digest": "sha256:7a1a1e7b7a540adda67255714b56d985bb8aa57a46677823b07513cc58b654af"
+          }
+        ]
+      }
+    },
+    "region-control-extensions": {
+      "id": "region-control-extensions",
+      "repository": "pk991233/region-control-extensions",
+      "version": "0.5.0",
+      "manifestUrl": "https://github.com/pk991233/region-control-extensions/releases/latest/download/module.json",
+      "downloadUrl": "https://github.com/pk991233/region-control-extensions/releases/download/v0.5.0/region-control-extensions.zip",
+      "releaseUrl": "https://github.com/pk991233/region-control-extensions/releases/tag/v0.5.0",
+      "publishedAt": "2026-12-12T15:45:04.000Z",
+      "source": "release",
+      "sourceRef": "v0.5.0",
+      "sourceManifestUrl": "https://github.com/pk991233/region-control-extensions/blob/v0.5.0/module.json",
+      "compatibility": {
+        "foundry": {
+          "minimum": "13.341",
+          "verified": "13.351",
+          "maximum": "13"
+        },
+        "systems": [
+          {
+            "id": "dnd5e",
+            "minimum": "5.0.0",
+            "verified": "5.3.3",
+            "maximum": "5.99.99"
+          }
+        ]
+      },
+      "checkedAt": "2026-12-17T22:17:32.000Z",
+      "attemptedAt": "2026-12-17T22:17:32.000Z",
+      "syncStatus": "ok",
+      "syncWarnings": [],
+      "validation": {
+        "method": "github-metadata",
+        "checkedAt": "2026-12-17T22:17:32.000Z",
+        "manifestSource": "release-tag",
+        "tagManifestBlobSha": "4d6db0915856e7b9504959b84d5d378685681edf",
+        "releaseAssetMetadataChecked": true,
+        "releaseManifestHttpChecked": false,
+        "packageHttpChecked": false,
+        "releaseManifestAssetUrl": "https://github.com/pk991233/region-control-extensions/releases/download/v0.5.0/module.json",
+        "releaseAssets": [
+          {
+            "name": "module.json",
+            "state": "uploaded",
+            "size": 1652,
+            "url": "https://github.com/pk991233/region-control-extensions/releases/download/v0.5.0/module.json",
+            "digest": "sha256:78def953067548213c0b56dc3a35ea77218372f7d830bf0d1ec8699c492701a2"
+          },
+          {
+            "name": "region-control-extensions.zip",
+            "state": "uploaded",
+            "size": 15886,
+            "url": "https://github.com/pk991233/region-control-extensions/releases/download/v0.5.0/region-control-extensions.zip",
+            "digest": "sha256:caf7cf5bedcdc695291735f41c0d2fdb7a9d77e35d9728316e3474ef747b3d7c"
+          }
+        ]
+      }
+    },
+    "minion-auto-combat": {
+      "id": "minion-auto-combat",
+      "repository": "pk991233/minion-auto-combat",
+      "version": "0.1.6",
+      "manifestUrl": "https://github.com/pk991233/minion-auto-combat/releases/latest/download/module.json",
+      "downloadUrl": "https://github.com/pk991233/minion-auto-combat/releases/download/v0.1.6/minion-auto-combat.zip",
+      "releaseUrl": "https://github.com/pk991233/minion-auto-combat/releases/tag/v0.1.6",
+      "publishedAt": "2026-12-17T21:43:55.000Z",
+      "source": "release",
+      "sourceRef": "v0.1.6",
+      "sourceManifestUrl": "https://github.com/pk991233/minion-auto-combat/blob/v0.1.6/module.json",
+      "compatibility": {
+        "foundry": {
+          "minimum": "13.339",
+          "verified": "13.351",
+          "maximum": "13"
+        },
+        "systems": [
+          {
+            "id": "dnd5e",
+            "minimum": "5.0.0",
+            "verified": "5.3.3"
+          }
+        ]
+      },
+      "checkedAt": "2026-12-17T22:17:32.000Z",
+      "attemptedAt": "2026-12-17T22:17:32.000Z",
+      "syncStatus": "ok",
+      "syncWarnings": [],
+      "validation": {
+        "method": "github-metadata",
+        "checkedAt": "2026-12-17T22:17:32.000Z",
+        "manifestSource": "release-tag",
+        "tagManifestBlobSha": "ff653eed1e4b52ef731a843394a7a8fbe7882d31",
+        "releaseAssetMetadataChecked": true,
+        "releaseManifestHttpChecked": false,
+        "packageHttpChecked": false,
+        "releaseManifestAssetUrl": "https://github.com/pk991233/minion-auto-combat/releases/download/v0.1.6/module.json",
+        "releaseAssets": [
+          {
+            "name": "minion-auto-combat.zip",
+            "state": "uploaded",
+            "size": 25923,
+            "url": "https://github.com/pk991233/minion-auto-combat/releases/download/v0.1.6/minion-auto-combat.zip",
+            "digest": "sha256:3b7316d293fdf3493003557d572cbc0a9b85cbee53cddba00d090a9d1314356c"
+          },
+          {
+            "name": "module.json",
+            "state": "uploaded",
+            "size": 836,
+            "url": "https://github.com/pk991233/minion-auto-combat/releases/download/v0.1.6/module.json",
+            "digest": "sha256:0223bbefb2e3736c627269a3717f620109bb775787ec579a9585ae990aaf423e"
+          }
+        ]
+      }
+    },
+    "shared-token-turns": {
+      "id": "shared-token-turns",
+      "repository": "pk991233/shared-token-turns",
+      "version": "0.1.2",
+      "manifestUrl": "https://github.com/pk991233/shared-token-turns/releases/latest/download/module.json",
+      "downloadUrl": "https://github.com/pk991233/shared-token-turns/releases/download/v0.1.2/shared-token-turns.zip",
+      "releaseUrl": "https://github.com/pk991233/shared-token-turns/releases/tag/v0.1.2",
+      "publishedAt": "2026-12-17T21:27:20.000Z",
+      "source": "release",
+      "sourceRef": "v0.1.2",
+      "sourceManifestUrl": "https://github.com/pk991233/shared-token-turns/blob/v0.1.2/module.json",
+      "compatibility": {
+        "foundry": {
+          "minimum": "13.341",
+          "maximum": "13"
+        },
+        "systems": [
+          {
+            "id": "dnd5e",
+            "minimum": "5.0.0",
+            "maximum": "5.999.999"
+          }
+        ]
+      },
+      "checkedAt": "2026-12-17T22:17:32.000Z",
+      "attemptedAt": "2026-12-17T22:17:32.000Z",
+      "syncStatus": "ok",
+      "syncWarnings": [],
+      "validation": {
+        "method": "github-metadata",
+        "checkedAt": "2026-12-17T22:17:32.000Z",
+        "manifestSource": "release-tag",
+        "tagManifestBlobSha": "979469d0fb44ee6e178765c616652bbd5d65df69",
+        "releaseAssetMetadataChecked": true,
+        "releaseManifestHttpChecked": false,
+        "packageHttpChecked": false,
+        "releaseManifestAssetUrl": "https://github.com/pk991233/shared-token-turns/releases/download/v0.1.2/module.json",
+        "releaseAssets": [
+          {
+            "name": "module.json",
+            "state": "uploaded",
+            "size": 788,
+            "url": "https://github.com/pk991233/shared-token-turns/releases/download/v0.1.2/module.json",
+            "digest": "sha256:cd055289a2a4808613af4923e43631c07f56b00519e4599a64f4b59016b77f17"
+          },
+          {
+            "name": "shared-token-turns.zip",
+            "state": "uploaded",
+            "size": 3836,
+            "url": "https://github.com/pk991233/shared-token-turns/releases/download/v0.1.2/shared-token-turns.zip",
+            "digest": "sha256:564b2095fc088d474015e210bd6e45cfec7d5cfed9697c72d283787305673ba5"
+          }
+        ]
+      }
+    },
+    "fvtt-google-sheet-sync": {
+      "id": "fvtt-google-sheet-sync",
+      "repository": "pk991233/fvtt-google-sheet-sync",
+      "version": "0.1.0",
+      "manifestUrl": "https://github.com/pk991233/fvtt-google-sheet-sync/releases/latest/download/module.json",
+      "downloadUrl": "https://github.com/pk991233/fvtt-google-sheet-sync/releases/download/v0.1.0/fvtt-google-sheet-sync.zip",
+      "releaseUrl": "https://github.com/pk991233/fvtt-google-sheet-sync/releases/tag/v0.1.0",
+      "publishedAt": "2026-12-02T21:40:48.000Z",
+      "source": "release",
+      "sourceRef": "v0.1.0",
+      "sourceManifestUrl": "https://github.com/pk991233/fvtt-google-sheet-sync/blob/v0.1.0/module.json",
+      "compatibility": {
+        "foundry": {
+          "minimum": "13.339",
+          "verified": "13.351",
+          "maximum": "13"
+        },
+        "systems": [
+          {
+            "id": "dnd5e",
+            "minimum": "5.0.0",
+            "verified": "5.3.3",
+            "maximum": "5.99.99"
+          }
+        ]
+      },
+      "checkedAt": "2026-12-17T22:17:32.000Z",
+      "attemptedAt": "2026-12-17T22:17:32.000Z",
+      "syncStatus": "ok",
+      "syncWarnings": [],
+      "validation": {
+        "method": "github-metadata",
+        "checkedAt": "2026-12-17T22:17:32.000Z",
+        "manifestSource": "release-tag",
+        "tagManifestBlobSha": "003fb6f7cba8389befd6c8af8480d20088f978c9",
+        "releaseAssetMetadataChecked": true,
+        "releaseManifestHttpChecked": false,
+        "packageHttpChecked": false,
+        "releaseManifestAssetUrl": "https://github.com/pk991233/fvtt-google-sheet-sync/releases/download/v0.1.0/module.json",
+        "releaseAssets": [
+          {
+            "name": "fvtt-google-sheet-sync.zip",
+            "state": "uploaded",
+            "size": 30214,
+            "url": "https://github.com/pk991233/fvtt-google-sheet-sync/releases/download/v0.1.0/fvtt-google-sheet-sync.zip",
+            "digest": "sha256:886b6624d5b2c2bc14133731598c57068dbb241670edd10183a5b52f3f76138b"
+          },
+          {
+            "name": "module.json",
+            "state": "uploaded",
+            "size": 1692,
+            "url": "https://github.com/pk991233/fvtt-google-sheet-sync/releases/download/v0.1.0/module.json",
+            "digest": "sha256:ec63420fcf736bf66552204555f8e3be33644db2eb53c32ee7e5273bbdd22317"
+          }
+        ]
+      }
+    }
+  }
+}
